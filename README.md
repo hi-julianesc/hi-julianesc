@@ -1,8 +1,11 @@
 # ¡Hola! Soy Julián 👋
 
 🎓 Licenciado en Sistemas de Información | Esp. en Gestión de Proyectos de Software. 
+
 🎓 Maestría en Ciencia de datos (in process).
+
 🧑🏻‍💻 Docente universitario e investigador en UADER.  
+
 📌 Interesado en Ciencia de Datos, IA, Mundo de Productos tecnológicos.
 
 ### 🛠️ Tecnologías
