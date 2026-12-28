@@ -7,7 +7,7 @@
 
 ### 🛠️ Tecnologías
 
-Python · SQL · PySpark · PostgreSQL · Git · DataBrick
+Python · SQL · PySpark · PostgreSQL · Git · DataBricks
 
 ### 📫 Conectemos
 
