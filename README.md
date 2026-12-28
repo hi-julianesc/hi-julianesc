@@ -1,16 +1,16 @@
-## Hi there 👋
+# ¡Hola! Soy Julián 👋
 
-<!--
-**hi-julianesc/hi-julianesc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Licenciado en Sistemas de Información | Esp. en Gestión de Proyectos de Software. 
+🎓 Maestría en Ciencia de datos (in process).
+🧑🏻‍💻 Docente universitario e investigador en UADER.  
+📌 Interesado en Ciencia de Datos, IA, Mundo de Productos tecnológicos.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python · SQL · PySpark · PostgreSQL · Git · DataBrick
+
+### 📫 Conectemos
+
+[LinkedIn](https://www.linkedin.com/in/escalantejulian/) ·
+
+📍 Concepción del Uruguay, Entre Ríos, Argentina 🇦🇷
